@@ -1,6 +1,13 @@
 # Pocket TTS English checkpoints
 
-15 original English model weights from Kyutai. Download individual files from the [checkpoints directory](checkpoints/). These files match the pinned revisions used by the [English benchmark](https://github.com/kiennkt05/pocket-tts/tree/main/benchmarks/english18).
+15 original English model weights from Kyutai. Download individual files from the [checkpoints directory](checkpoints/) or clone the whole repository with Git LFS:
+
+```bash
+git clone https://github.com/kiennkt05/pocket-tts-english-checkpoints.git
+cd pocket-tts-english-checkpoints
+git lfs pull
+sha256sum -c SHA256SUMS
+``` These files match the pinned revisions used by the [English benchmark](https://github.com/kiennkt05/pocket-tts/tree/main/benchmarks/english18).
 
 Kyutai publishes these weights under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit: Kyutai, *Pocket TTS*. The weights are unmodified; only the asset filenames identify their checkpoints. See the [Kyutai model card](https://huggingface.co/kyutai/pocket-tts) for the authors, license and usage terms.
 
