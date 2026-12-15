@@ -32,3 +32,14 @@ To run a checkpoint, use its matching YAML config from [`pocket_tts/config`](htt
 | `english_drifting_26-09.safetensors` | 217,448,348 bytes | `fcbf6fd2ead417875d7700671f1b593b7e5c26962515635c3bdcc108c5261f2e` | [Kyutai](https://huggingface.co/kyutai/pocket-tts/blob/75cfe24e3142233bb81887fed3482e9652bb4a6e/languages/english_drifting_26-09/model.safetensors) |
 
 The model card prohibits unauthorized voice impersonation or cloning, deception and other harmful or unlawful uses. [Kyutai Pocket TTS](https://huggingface.co/kyutai/pocket-tts).
+
+## Phonon checkpoints
+
+These are the original Gradium Phonon release files used by the [English benchmark](https://github.com/kiennkt05/pocket-tts/tree/main/benchmarks/english18). Each model folder contains its config, tokenizer, weights and default voice. Model files are unchanged. Use `lang=en` for the English benchmark.
+
+| Model | Weights and tokenizer license | Original release | Pinned revision |
+| --- | --- | --- | --- |
+| [phonon-31m-en](phonon/phonon-31m-en/) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [Gradium](https://huggingface.co/gradium/phonon-31m-en/tree/0a1604157a6c659480e779361a61f809451d0d49) | `0a1604157a6c659480e779361a61f809451d0d49` |
+| [phonon-40m-multilingual](phonon/phonon-40m-multilingual/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-40m-multilingual/tree/6cd789ef4d045ecaaf164e8c49483f90f7346c48) | `6cd789ef4d045ecaaf164e8c49483f90f7346c48` |
+
+The CC BY-NC 4.0 model is for noncommercial use. Gradium also asks users to avoid impersonation or deception. Follow the original model cards for terms and usage details.
