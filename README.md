@@ -40,6 +40,7 @@ These are the original Gradium Phonon release files used by the [English benchma
 | Model | Weights and tokenizer license | Original release | Pinned revision |
 | --- | --- | --- | --- |
 | [phonon-31m-en](phonon/phonon-31m-en/) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [Gradium](https://huggingface.co/gradium/phonon-31m-en/tree/0a1604157a6c659480e779361a61f809451d0d49) | `0a1604157a6c659480e779361a61f809451d0d49` |
+| [phonon-40m-en](phonon/phonon-40m-en/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-40m-en/tree/7f272ab628805f627d4551034d9b7be3555723e9) | `7f272ab628805f627d4551034d9b7be3555723e9` |
 | [phonon-40m-multilingual](phonon/phonon-40m-multilingual/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-40m-multilingual/tree/6cd789ef4d045ecaaf164e8c49483f90f7346c48) | `6cd789ef4d045ecaaf164e8c49483f90f7346c48` |
 
-The CC BY-NC 4.0 model is for noncommercial use. Gradium also asks users to avoid impersonation or deception. Follow the original model cards for terms and usage details.
+The CC BY-NC 4.0 models are for noncommercial use. Gradium also asks users to avoid impersonation or deception. Follow the original model cards for terms and usage details.
