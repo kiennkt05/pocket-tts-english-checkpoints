@@ -35,10 +35,13 @@ The model card prohibits unauthorized voice impersonation or cloning, deception 
 
 ## Phonon checkpoints
 
-These are the original Gradium Phonon release files used by the [English benchmark](https://github.com/kiennkt05/pocket-tts/tree/main/benchmarks/english18). Each model folder contains its config, tokenizer, weights and default voice. Model files are unchanged. Use `lang=en` for the English benchmark.
+These are the original Gradium Phonon release files used by the [English benchmark](https://github.com/kiennkt05/pocket-tts/tree/main/benchmarks/english18). Each folder contains the original model files. The 4.5M model has nine built-in voices. Model files are unchanged. Use `lang=en` for the English benchmark.
 
 | Model | Weights and tokenizer license | Original release | Pinned revision |
 | --- | --- | --- | --- |
+| [phonon-4.5m-en-9voices](phonon/phonon-4.5m-en-9voices/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-4.5m-en-9voices/tree/36894c6cb669fb9ee6cd6c733a019f0263dd7962) | `36894c6cb669fb9ee6cd6c733a019f0263dd7962` |
+| [phonon-6.8m-en](phonon/phonon-6.8m-en/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-6.8m-en/tree/eaeeb489e98d5e6f22cff7cfd5c6d47ca3589b7f) | `eaeeb489e98d5e6f22cff7cfd5c6d47ca3589b7f` |
+| [phonon-13.3m-en](phonon/phonon-13.3m-en/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-13.3m-en/tree/69ad221909af44d07c33103d381fa853b632d3d7) | `69ad221909af44d07c33103d381fa853b632d3d7` |
 | [phonon-31m-en](phonon/phonon-31m-en/) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [Gradium](https://huggingface.co/gradium/phonon-31m-en/tree/0a1604157a6c659480e779361a61f809451d0d49) | `0a1604157a6c659480e779361a61f809451d0d49` |
 | [phonon-40m-en](phonon/phonon-40m-en/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-40m-en/tree/7f272ab628805f627d4551034d9b7be3555723e9) | `7f272ab628805f627d4551034d9b7be3555723e9` |
 | [phonon-40m-multilingual](phonon/phonon-40m-multilingual/) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) | [Gradium](https://huggingface.co/gradium/phonon-40m-multilingual/tree/6cd789ef4d045ecaaf164e8c49483f90f7346c48) | `6cd789ef4d045ecaaf164e8c49483f90f7346c48` |
